@@ -1,0 +1,4 @@
+slice,minlab,best_unfiltered,label_unfiltered,reward_unfiltered,best_eligible,reward_eligible,reward_cost_of_filter,compliant
+URLLC,3,0,1,0.6533068616936323,3,0.5695099416125158,0.0837969200811165,False
+eMBB,3,0,1,0.7733344975409754,3,0.7613784961973237,0.011956001343651712,False
+mMTC,1,0,1,0.4853401855544243,0,0.4853401855544243,0.0,True
